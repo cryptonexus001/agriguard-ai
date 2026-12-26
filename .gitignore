@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+server/agriguard.db
+server/agriguard.db-shm
+server/agriguard.db-wal
+server/uploads/*
+!server/uploads/.gitkeep
