@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import { LANGUAGES } from '../data/diseases.js';
 
 const GEMINI_ENDPOINT =
-  'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
+  'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent';
 
 export async function diagnoseWithGeminiVision({
   imagePath,
